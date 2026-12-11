@@ -1,0 +1,102 @@
+@font-face {
+  font-family: 'Halloween';
+  src: url(CreepyHouse_PERSONAL_USE_ONLY.otf) ;
+}
+@font-face {
+  font-family: 'Halloween_texto';
+  src: url(Hello_Pumpkin.otf);
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0;
+}
+
+body{
+    background-image: url(img/fondoD.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    font-family: 'Halloween';
+    backdrop-filter: contrast(90%);
+}
+
+.container-btn{
+    color: aliceblue;
+    display: inline-block;
+    width: 100%;
+    line-height: 1.5;
+    margin: 300px auto;
+    text-align: center;
+    letter-spacing: 3px;
+    text-shadow: 
+    -1px -1px 0 #000,  
+    1px -1px 0 #000,
+    -1px  1px 0 #000,
+    1px  1px 0 #000;
+    
+    h1{
+        font-size: 60px;
+        letter-spacing: 3px;
+    }
+
+    p{
+        font-size: 60px;
+        font-family: 'Halloween_texto';
+        font-weight: 900;
+    }
+}
+
+.btn{
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    display: inline-block; /*veo luego si hay q cambiarlo a block*/
+    margin-top: 10px;
+    border-radius: 5px;
+    padding: 5px;
+    cursor: pointer;
+    font-family: 'Halloween_texto';
+    letter-spacing: 3px;
+      color: #fff;
+    text-shadow: 
+    -1px -1px 0 #000,  
+    1px -1px 0 #000,
+    -1px  1px 0 #000,
+    1px  1px 0 #000;
+    
+}
+
+.btn:hover {
+    transition: 1s;
+    color: #8E420B;
+    background: white;
+    border: 1px solid white;
+    text-shadow: none;
+}
+ 
+
+@media (max-width: 600px) {
+    body{
+        background-image: url(img/fondoM.jpg);
+    }
+
+    .container-btn{
+        
+        h1{
+            font-size: 50px;
+        }
+
+        p{
+            font-size: 50px;
+            margin: 0px 20px 0px 20px;
+        }
+    }
+
+    .btn{
+        font-size: 40px;
+    }
+}
